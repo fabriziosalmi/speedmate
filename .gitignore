@@ -4,6 +4,10 @@ applicable.md
 vendor/
 PLAN.md
 CHANGELOG*
+# The project changelogs are release documents and stay tracked
+# (docs/dev/contributing.md lists CHANGELOG.md in the PR and release checklists).
+!/CHANGELOG.md
+!/CHANGELOG-v0.4.0.md
 TEST-COVERAGE.md
 docs/node_modules
 issue-*.txt
