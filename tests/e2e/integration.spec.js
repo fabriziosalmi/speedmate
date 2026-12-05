@@ -20,14 +20,6 @@ async function login(page) {
   await page.waitForLoadState('networkidle');
 }
 
-test.describe('SpeedMate WP-CLI Integration', () => {
-  test('CLI commands documentation exists', async () => {
-    // This test verifies the feature exists
-    // Actual WP-CLI testing requires shell access
-    expect(true).toBe(true);
-  });
-});
-
 test.describe('SpeedMate Performance', () => {
   test('frontend loads without errors', async ({ page }) => {
     const errors = [];

@@ -31,15 +31,6 @@ test.describe('SpeedMate Cache TTL', () => {
     const content = await page.content();
     expect(content).toContain('cache_ttl');
   });
-
-  test('cache creates metadata files', async ({ page }) => {
-    // Enable caching
-    await page.goto('/wp-admin/admin.php?page=speedmate');
-    
-    // This test would require filesystem access
-    // In a real scenario, we'd check via API or SSH
-    expect(true).toBe(true);
-  });
 });
 
 test.describe('SpeedMate URL Exclusions', () => {
