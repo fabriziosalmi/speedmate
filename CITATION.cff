@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: "If you use speedmate in research, benchmarks, or production documentation, please cite it as below."
+title: "speedmate"
+abstract: "A lightweight, zero-configuration WordPress performance plugin"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/speedmate"
+url: "https://github.com/fabriziosalmi/speedmate"
+license: "MIT"
+version: "0.4.2"
+date-released: "2026-01-26"
+keywords:
+  - "cache"
+  - "caching"
+  - "performance"
+  - "wordpress"
+  - "optimization"
+  - "web-performance"
+  - "php"
+  - "open-source"
